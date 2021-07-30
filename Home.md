@@ -13,4 +13,6 @@ For advanced users
 For developers
 
 * [[sqlite_tables]]
+* [[wishlist]]
+
 
