@@ -5,6 +5,7 @@ Welcome to the ezgff wiki!
 For users
 
 * [Manual of ezgff CLI](manual)
+* [Manual of utility scripts](manual_utilities)
 
 For advanced users
 
